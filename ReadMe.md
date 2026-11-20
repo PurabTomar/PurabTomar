@@ -1,18 +1,82 @@
-# 💫 About Me:
-# Hi, I'm Purab! 👋<br><br>🎓 I'm a first-year B.Tech IT student passionate about exploring technology, experimenting with AI tools, and learning by building projects.<br><br>🔭 I’m currently exploring Vibe Coding, AI tools & AI-powered development.<br><br>👯 I’m looking to collaborate on beginner-friendly projects, hackathons & tech events.<br><br>🤝 I’m looking for help with coding, Web Development & improving my problem-solving skills.<br><br>🌱 I’m currently learning Python, Programming Fundamentals, GitHub & Vibe Coding.<br><br>💬 Ask me about College Life, Hackathons, GDG On Campus & my learning journey.<br><br>⚡ Fun fact: I'm a first-year B.Tech student who loves exploring new technologies and participating in hackathons!
+<!-- Profile README for github.com/PurabTomar -->
 
+<div align="center">
+  <h1>Hey, I'm Purab Tomar 👋</h1>
+  <h3>B.Tech IT Student | AI & Web Development Explorer | Hackathon Enthusiast</h3>
+  <p>
+    Curious about technology, driven by ideas, and learning by building.
+  </p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/rise_purab/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BEi8uJEQSRRGpLoZDHZ8tRw%3D%3D) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:purabtomarvds@gmail.com) 
+  <a href="https://www.instagram.com/rise_purab/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:purabtomarvds@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/PurabTomar">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=PurabTomar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=PurabTomar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=PurabTomar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Exploring+AI-powered+development;Learning+to+build+for+the+web;Turning+ideas+into+projects;Learning+something+new+every+day" alt="Typing introduction" />
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=PurabTomar&icon=5&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+I'm a first-year **B.Tech Information Technology student** with a growing interest in **artificial intelligence, software development, and the web**. I enjoy exploring new tools, experimenting with AI-assisted development, and learning how ideas can become useful real-world projects.
+
+I believe in learning by doing: building, testing, improving, and understanding something new with every project.
+
+- 🎓 **Currently pursuing:** B.Tech in Information Technology
+- 🌱 **Learning:** Python, programming fundamentals, Git & GitHub
+- 🔭 **Exploring:** AI tools, AI-assisted development, vibe coding, and web development
+- 🤝 **Community:** Co-organiser at **GDG On Campus SATI**
+- 🚀 **Interested in:** Hackathons, collaborative projects, and practical problem-solving
+
+## 🧭 What I'm Focused On
+
+| Focus area | What I'm working towards |
+|---|---|
+| **Programming** | Building strong fundamentals and becoming more confident with Python |
+| **Web Development** | Understanding how modern websites and applications are built |
+| **AI & Vibe Coding** | Using AI tools thoughtfully to prototype ideas and improve workflows |
+| **Collaboration** | Learning with teams through hackathons and campus tech communities |
+
+## 🛠️ Tech & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+  <img src="https://img.shields.io/badge/AI_Tools-7B61FF?style=for-the-badge&logo=sparkles&logoColor=white" alt="AI tools" />
+</p>
+
+<sub>These are part of my current learning toolkit, and I'm continuously expanding my experience with them.</sub>
+
+## 🌐 Community & Collaboration
+
+I enjoy being part of spaces where people share ideas, learn together, and build things. Through **GDG On Campus SATI** and hackathons, I'm working on improving my technical skills, teamwork, and ability to turn problems into practical solutions.
+
+I'm open to collaborating on beginner-friendly projects, student-led initiatives, and hackathon teams where I can contribute, learn, and grow.
+
+## 📊 GitHub at a Glance
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PurabTomar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Purab's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PurabTomar&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <br />
+  <img width="70%" src="https://streak-stats.demolab.com?user=PurabTomar&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+---
+
+<div align="center">
+  <b>“Stay curious. Keep building. Improve every day.”</b>
+  <br /><br />
+  <img src="https://komarev.com/ghpvc/?username=PurabTomar&style=flat-square&color=58A6FF&label=Profile+Views" alt="Profile views" />
+</div>
+
+<!-- Add your LinkedIn profile badge here once you have your public profile URL. -->
