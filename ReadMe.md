@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=260&section=header&text=PURAB%20TOMAR&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20CSE%20%E2%80%A2%20AI%20%26%20Web%20Explorer%20%E2%80%A2%20Hackathon%20Enthusiast&descSize=18&descAlignY=60" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=240&section=header&text=Purab%20Tomar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20AI%20%26%20Web%20Explorer%20%7C%20Hackathon%20Enthusiast&descSize=18&descAlignY=58" alt="Header" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&random=false&width=760&height=50&lines=Hey+there!+I'm+Purab+%F0%9F%91%8B;Co-organiser+%40+GDG+On+Campus+SATI+%F0%9F%9A%80;Exploring+AI-powered+development+%F0%9F%A4%96;Building+ideas+into+real+projects+%F0%9F%92%A1;Learning+something+new+every+day+%E2%9C%A8" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Hey+there!+I'm+Purab+%F0%9F%91%8B;B.Tech+CSE+%40+SATI+Vidisha+%F0%9F%8E%93;Co-organiser+%40+GDG+On+Campus+SATI+%F0%9F%9A%80;Building+with+AI+%26+code+%F0%9F%A4%96;Turning+ideas+into+projects+%F0%9F%92%A1" alt="Typing intro" />
 
 <br/>
 
@@ -15,9 +15,9 @@
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/B.Tech-CSE_1st_Year-6E40C9?style=for-the-badge&labelColor=0D1117" alt="Branch" />
+<img src="https://img.shields.io/badge/GDG_On_Campus-SATI-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=0D1117" alt="GDG" />
 <img src="https://komarev.com/ghpvc/?username=PurabTomar&style=for-the-badge&color=00F5FF&labelColor=0D1117&label=PROFILE+VIEWS" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/PurabTomar?style=for-the-badge&logo=github&color=6E40C9&labelColor=0D1117" alt="Followers" />
-<img src="https://img.shields.io/github/stars/PurabTomar?style=for-the-badge&logo=github&color=1F6FEB&labelColor=0D1117" alt="Stars" />
 
 </div>
 
@@ -31,14 +31,43 @@ const purab = {
   role: "B.Tech CSE Student (1st Year)",
   college: "SATI Vidisha",
   community: "Co-organiser @ GDG On Campus SATI",
-  currentlyLearning: ["C", "Python", "Git & GitHub", "Web Development"],
-  exploring: ["AI Tools", "Vibe Coding", "Google Cloud", "AI-Assisted Development"],
+  currentlyLearning: ["C", "Python", "Git & GitHub"],
+  exploring: ["AI Tools", "Vibe Coding", "Google Cloud", "Web Development"],
   loves: ["Hackathons", "Building Projects", "Teamwork"],
-  motto: "Learn by building, breaking & rebuilding 🔁"
+  motto: "Learn by building, breaking & rebuilding"
 };
 ```
 
-> 💭 *"Curious about technology, driven by ideas, and learning by building."*
+> [!NOTE]
+> 💭 *Curious about technology, driven by ideas, and learning by building.*
+
+<details>
+<summary><b>🎲 Fun facts (click to open)</b></summary>
+<br/>
+
+- 🎸 Learning guitar in free time
+- 🎬 Into video editing
+- 🤖 I love finding new, unusual ways to use AI tools
+- 🏆 Won my first workshop hackathon in 1st semester
+
+</details>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/PurabTomar/Book-Notes-Swap"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=Book-Notes-Swap&theme=radical&hide_border=true" alt="Book-Notes-Swap" /></a>
+<a href="https://github.com/PurabTomar/TECHNOVA-2027-"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=TECHNOVA-2027-&theme=radical&hide_border=true" alt="TECHNOVA-2027" /></a>
+
+<a href="https://github.com/PurabTomar/purab-invaders"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=purab-invaders&theme=radical&hide_border=true" alt="purab-invaders" /></a>
+<a href="https://github.com/PurabTomar/stale-detector"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=stale-detector&theme=radical&hide_border=true" alt="stale-detector" /></a>
+
+<a href="https://github.com/PurabTomar/book-swap"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=book-swap&theme=radical&hide_border=true" alt="book-swap" /></a>
+<a href="https://github.com/PurabTomar/campus-hub"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=campus-hub&theme=radical&hide_border=true" alt="campus-hub" /></a>
+
+</div>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -58,37 +87,46 @@ const purab = {
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-## 🧭 What I'm Focused On
+## 🗓️ My 2026 Journey
 
-<div align="center">
-
-| 🎯 Focus Area | 🛣️ What I'm Working Towards |
-|:---:|:---|
-| **💻 Programming** | Strong fundamentals in C & Python |
-| **🌐 Web Development** | Understanding how modern websites & apps are built |
-| **🤖 AI & Vibe Coding** | Using AI tools thoughtfully to prototype ideas faster |
-| **🤝 Collaboration** | Learning with teams via hackathons & campus communities |
-
-</div>
+| 📅 When | 🎯 What happened |
+|:---|:---|
+| **30 Aug** | 🏆 Build Night Champion, Google Student Ambassador Program |
+| **12 Sep** | 🥇 1st Position at Vishva Tech'26 with **Book & Notes Swap** |
+| **Sep** | 🎮 Built **Purab Invaders** using prompt engineering at BUILD WITH AI |
+| **17 Oct** | ✍️ Wrote an essay for VBYLD 2027 (MY Bharat) |
+| **Nov** | 🌌 Built **TECHNOVA-2027** for the Code Crack 3.0 Hackathon and made my first GitHub PR |
+| **Nov** | 🧠 Hackathon project: **Stale-Answer Detector** (Python) |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🛠️ Tech & Tools
 
-<div align="center">
+**📚 Learning (fundamentals):**
 
-<img src="https://skillicons.dev/icons?i=c,py,git,github,vscode,gcp,supabase&theme=dark" alt="Skills" />
+<img src="https://skillicons.dev/icons?i=c,py,git,github,vscode&theme=dark" alt="Learning" />
 
-<br/><br/>
+**⚡ Used in my projects (built with AI-assisted development):**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,supabase,gcp&theme=dark" alt="Project stack" />
+
+<br/>
 
 <img src="https://img.shields.io/badge/AI_Tools-7B61FF?style=for-the-badge&logo=sparkles&logoColor=white" alt="AI tools" />
 <img src="https://img.shields.io/badge/Vibe_Coding-FF6F61?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Vibe coding" />
 <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio" />
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
 
-<sub>Part of my current learning toolkit, always expanding 🌱</sub>
+### 📈 Skill Meter
 
-</div>
+| Skill | Level |
+|:---|:---|
+| 🤖 AI tools & Vibe Coding | `████████░░` Comfortable |
+| 🔧 Git & GitHub | `█████░░░░░` Getting there |
+| 🐍 Python | `████░░░░░░` Learning |
+| 💻 C | `███░░░░░░░` Just started |
+
+<sub>Always expanding 🌱</sub>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -102,14 +140,6 @@ const purab = {
 <br/>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=PurabTomar&theme=radical&hide_border=true" alt="Streak" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=PurabTomar&theme=react-dark&hide_border=true&area=true&color=00F5FF&line=6E40C9&point=FFFFFF&custom_title=Contribution%20Graph" alt="Activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=PurabTomar&theme=radical&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies" />
 
 </div>
 
@@ -129,15 +159,14 @@ const purab = {
 
 ## 🤝 Let's Collaborate
 
-I enjoy spaces where people share ideas, learn together, and build things. Through **GDG On Campus SATI** and hackathons, I'm improving my technical skills, teamwork, and ability to turn problems into practical solutions.
+> [!TIP]
+> 🚀 **Open to:** beginner-friendly projects, student-led initiatives & hackathon teams. Let's build something together!
 
-🚀 **Open to:** beginner-friendly projects, student-led initiatives & hackathon teams. Let's build something together!
+I enjoy spaces where people share ideas, learn together, and build things. Through **GDG On Campus SATI** and hackathons, I'm improving my technical skills, teamwork, and ability to turn problems into practical solutions.
 
 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/purab-tomar-3ba067433) • [Email](mailto:purabtomarvds@gmail.com) • [Instagram](https://www.instagram.com/rise_purab/)
 
 <div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Quote" />
 
 ### ✨ *Stay curious. Keep building. Improve every day.* ✨
 
