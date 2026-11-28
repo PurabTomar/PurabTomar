@@ -2,7 +2,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=240&section=header&text=Purab%20Tomar&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CSE%20%7C%20AI%20%26%20Web%20Explorer%20%7C%20Hackathon%20Enthusiast&descSize=18&descAlignY=58" alt="Header" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=200&section=header" alt="" width="100%" />
+
+<h1>Purab Tomar</h1>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=760&height=50&lines=Hey+there!+I'm+Purab+%F0%9F%91%8B;B.Tech+CSE+%40+SATI+Vidisha+%F0%9F%8E%93;Co-organiser+%40+GDG+On+Campus+SATI+%F0%9F%9A%80;Building+with+AI+%26+code+%F0%9F%A4%96;Turning+ideas+into+projects+%F0%9F%92%A1" alt="Typing intro" />
 
@@ -41,6 +43,14 @@ const purab = {
 > [!NOTE]
 > 💭 *Curious about technology, driven by ideas, and learning by building.*
 
+### ⚡ Right Now
+
+| | |
+|:---|:---|
+| 🔨 **Building** | Stale-Answer Detector (Python) |
+| 📖 **Learning** | C programming, Python, Git & GitHub |
+| 🤝 **Looking for** | Hackathon teams & student-led projects |
+
 <details>
 <summary><b>🎲 Fun facts (click to open)</b></summary>
 <br/>
@@ -56,18 +66,14 @@ const purab = {
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<a href="https://github.com/PurabTomar/Book-Notes-Swap"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=Book-Notes-Swap&theme=radical&hide_border=true" alt="Book-Notes-Swap" /></a>
-<a href="https://github.com/PurabTomar/TECHNOVA-2027-"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=TECHNOVA-2027-&theme=radical&hide_border=true" alt="TECHNOVA-2027" /></a>
-
-<a href="https://github.com/PurabTomar/purab-invaders"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=purab-invaders&theme=radical&hide_border=true" alt="purab-invaders" /></a>
-<a href="https://github.com/PurabTomar/stale-detector"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=stale-detector&theme=radical&hide_border=true" alt="stale-detector" /></a>
-
-<a href="https://github.com/PurabTomar/book-swap"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=book-swap&theme=radical&hide_border=true" alt="book-swap" /></a>
-<a href="https://github.com/PurabTomar/campus-hub"><img height="150" src="https://github-readme-stats.vercel.app/api/pin/?username=PurabTomar&repo=campus-hub&theme=radical&hide_border=true" alt="campus-hub" /></a>
-
-</div>
+| 🚀 Project | 📝 What it does | 🧰 Stack |
+|:---|:---|:---|
+| [**Book-Notes-Swap**](https://github.com/PurabTomar/Book-Notes-Swap) 🥇 | SATI Swap: a SATI-only student marketplace to buy, sell, exchange books, notes, lab manuals & PYQs with a WhatsApp-inspired campus experience | `JavaScript` |
+| [**TECHNOVA-2027**](https://github.com/PurabTomar/TECHNOVA-2027-) 🌌 | Responsive space-themed college fest website for the Code Crack 3.0 Hackathon, with event filtering, timeline schedule & strict form validation | `JavaScript` |
+| [**purab-invaders**](https://github.com/PurabTomar/purab-invaders) 🎮 | Retro Space Invaders game built entirely through prompt engineering with Google AI Studio (Gemini) at the BuildWithAI workshop | `HTML` `Gemini` |
+| [**stale-detector**](https://github.com/PurabTomar/stale-detector) 🧠 | Stale-Answer Detector, my hackathon project | `Python` |
+| [**book-swap**](https://github.com/PurabTomar/book-swap) 💼 | Developer portfolio with a dynamic projects list and a working contact form | `React` `Vite` `TypeScript` `Tailwind` `Supabase` |
+| [**campus-hub**](https://github.com/PurabTomar/campus-hub) 🏫 | Campus-focused web project | `JavaScript` |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -81,7 +87,7 @@ const purab = {
 | 🏆 **Build Night Champion:** "Fund My Crazy" | Google Student Ambassador Program 2026 |
 | 🎖️ **Google Cloud Skill Badge:** Develop AI-powered Prototypes in Google AI Studio | Google Skills |
 | 🤖 **Participant:** BUILD WITH AI Hands-On Workshop | Coding Club SATI x Growthsquare |
-| 🇮🇳 **Participant:** VBYLD 2027 Essay | MY Bharat, Ministry of Youth Affairs & Sports |
+| 🏛️ **Participant:** VBYLD 2027 Essay | MY Bharat, Ministry of Youth Affairs & Sports |
 
 </div>
 
@@ -95,8 +101,8 @@ const purab = {
 | **12 Sep** | 🥇 1st Position at Vishva Tech'26 with **Book & Notes Swap** |
 | **Sep** | 🎮 Built **Purab Invaders** using prompt engineering at BUILD WITH AI |
 | **17 Oct** | ✍️ Wrote an essay for VBYLD 2027 (MY Bharat) |
-| **Nov** | 🌌 Built **TECHNOVA-2027** for the Code Crack 3.0 Hackathon and made my first GitHub PR |
-| **Nov** | 🧠 Hackathon project: **Stale-Answer Detector** (Python) |
+| **Nov** | 🌌 Built **TECHNOVA-2027** for Code Crack 3.0 and made my first GitHub PR |
+| **Nov** | 🧠 Started the **Stale-Answer Detector** hackathon project (Python) |
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
@@ -104,7 +110,7 @@ const purab = {
 
 **📚 Learning (fundamentals):**
 
-<img src="https://skillicons.dev/icons?i=c,py,git,github,vscode&theme=dark" alt="Learning" />
+<img src="https://skillicons.dev/icons?i=c,py,git,vscode&theme=dark" alt="Learning" />
 
 **⚡ Used in my projects (built with AI-assisted development):**
 
@@ -116,15 +122,16 @@ const purab = {
 <img src="https://img.shields.io/badge/Vibe_Coding-FF6F61?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="Vibe coding" />
 <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio" />
 <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 
 ### 📈 Skill Meter
 
-| Skill | Level |
-|:---|:---|
-| 🤖 AI tools & Vibe Coding | `████████░░` Comfortable |
-| 🔧 Git & GitHub | `█████░░░░░` Getting there |
-| 🐍 Python | `████░░░░░░` Learning |
-| 💻 C | `███░░░░░░░` Just started |
+| Skill | Level | |
+|:---|:---|:---|
+| 🤖 AI tools & Vibe Coding | 🟪🟪🟪🟪🟪🟪🟪🟪⬛⬛ | Comfortable |
+| 🔧 Git & GitHub | 🟦🟦🟦🟦🟦⬛⬛⬛⬛⬛ | Getting there |
+| 🐍 Python | 🟦🟦🟦🟦⬛⬛⬛⬛⬛⬛ | Learning |
+| 💻 C | 🟦🟦🟦⬛⬛⬛⬛⬛⬛⬛ | Just started |
 
 <sub>Always expanding 🌱</sub>
 
@@ -170,6 +177,6 @@ I enjoy spaces where people share ideas, learn together, and build things. Throu
 
 ### ✨ *Stay curious. Keep building. Improve every day.* ✨
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=140&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:6E40C9,70:1F6FEB,100:00F5FF&height=140&section=footer" alt="" width="100%" />
 
 </div>
