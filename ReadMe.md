@@ -27,20 +27,21 @@
 
 ## 👨‍💻 About Me
 
-```js
-const purab = {
-  name: "Purab Tomar",
-  role: "B.Tech CSE Student (1st Year)",
-  college: "SATI Vidisha",
-  community: "Co-organiser @ GDG On Campus SATI",
-  currentlyLearning: ["C", "Python", "Git & GitHub"],
-  exploring: ["AI Tools", "Vibe Coding", "Google Cloud", "Web Development"],
-  loves: ["Hackathons", "Building Projects", "Teamwork"],
-  motto: "Learn by building, breaking & rebuilding"
-};
-```
+<div align="center">
+<img src="./about.svg" alt="About Purab" width="90%" />
+</div>
 
-> [!NOTE]
+<br/>
+
+<div align="center">
+
+| 🌱 Learning | 🔭 Exploring | 💖 Loves |
+|:---:|:---:|:---:|
+| `C` `Python` `Git & GitHub` | `AI Tools` `Vibe Coding` `Google Cloud` | `Hackathons` `Projects` `Teamwork` |
+
+<img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=28&duration=4000&pause=1500&color=00F5FF&center=true&vCenter=true&width=800&height=55&lines=Curious+about+technology%2C+driven+by+ideas%2C;Learning+by+building.+%E2%9C%A8" alt="Quote" />
+
+</div>
 > 💭 *Curious about technology, driven by ideas, and learning by building.*
 
 ### ⚡ Right Now
